@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mostrador: ventas e inventario</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+<section id="login">
+<form id="fl">
+<img id="lg" class="logo" alt="Logo">
+<h1>Mostrador</h1>
+<p>Ventas e inventario para tu negocio</p>
+<label>Usuario<input id="u" value="admin" required></label>
+<label>Contraseña<input id="p" type="password" value="1234" required></label>
+<button class="pri">Iniciar sesión</button>
+<small>Demo, contraseña 1234: maria, juan y pedro (facturan), caja (cobra), admin (todo)</small>
+</form>
+</section>
+<div id="app" class="hide"><nav id="nav"></nav><main id="main"></main></div>
+<div id="msg" class="hide" role="status"></div>
+<div id="tk" class="hide"></div>
+<script src="js/app.js" defer></script>
+</body>
+</html>
